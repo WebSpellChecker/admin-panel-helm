@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.0](https://github.com/WebSpellChecker/admin-panel-helm/compare/v1.3.1...v1.4.0) - 2026-11-30
+
+### Features
+
+* update Admin-panel to 3.4.0 (#35) ([bd11f20](https://github.com/WebSpellChecker/admin-panel-helm/commit/bd11f20c8553f53191e3d299525ade651f36938d))
+
+### Bug fixes
+
+* update Admin-panel to 3.4.1 (#36) ([b5cfe33](https://github.com/WebSpellChecker/admin-panel-helm/commit/b5cfe33762bd10809c300d4bbfed0e04e79c2ec5))
+
 ## [1.3.1](https://github.com/WebSpellChecker/admin-panel-helm/compare/v1.3.0...v1.3.1) - 2026-11-15
 
 ### Bug fixes
